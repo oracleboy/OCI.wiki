@@ -1,1 +1,1 @@
-Welcome to the OCI wiki!
+Welcome to the Oracle Cloud Infastructure.
