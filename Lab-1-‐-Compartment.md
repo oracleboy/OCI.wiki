@@ -39,6 +39,35 @@ How to create Compartment
 <img width="954" height="276" alt="image" src="https://github.com/user-attachments/assets/9ab84628-f58a-42f6-a53f-5beba8c6ca90" />
 
 
+**Now we have to create child compartment for compute and storage**
+
+**click on the application compartment**
+
+<img width="536" height="299" alt="image" src="https://github.com/user-attachments/assets/2573bd06-b8af-46ff-81df-6663fbb30a92" />
+
+
+**Then Click on create comapartment**
+
+<img width="515" height="257" alt="image" src="https://github.com/user-attachments/assets/9031813b-a55f-4db0-ae5b-b93343b7d209" />
+
+
+**Enter the name and description for child compartment for compute & storage and choose the parent compartment as app compartment**
+
+<img width="950" height="337" alt="image" src="https://github.com/user-attachments/assets/ab53fa76-b71b-4ba4-98fe-4f8ac24454ca" />
+
+
+**click on create compartment**
+
+<img width="950" height="337" alt="image" src="https://github.com/user-attachments/assets/3a187de5-aef6-4356-81df-811ea715b3cd" />
+
+
+**Create child compartment for network**
+
+**So enter the name and description and select the parent comaprtment and the then click on create compartment**
+ 
+<img width="953" height="343" alt="image" src="https://github.com/user-attachments/assets/66698a6f-59b2-4222-a38d-7f889d8b7196" />
+
+
 
 
 
