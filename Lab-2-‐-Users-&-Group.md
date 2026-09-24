@@ -66,6 +66,9 @@ In OCI (Oracle Cloud Infrastructure), Users and Groups are part of Identity and 
 <img width="906" height="372" alt="image" src="https://github.com/user-attachments/assets/b63008e0-b119-4874-81fd-57fd8b47a45c" />
 
 
+**Click on create group and add the users which we have created**
+
+<img width="945" height="355" alt="image" src="https://github.com/user-attachments/assets/8de6895e-d91e-4f8e-bba0-8a68965f5be1" />
 
 
 
