@@ -43,3 +43,4 @@
 
 **Write down the policy and click on create option
 
+<img width="765" height="345" alt="image" src="https://github.com/user-attachments/assets/916f83b8-3396-4c1f-8566-6e1e525d187e" />
