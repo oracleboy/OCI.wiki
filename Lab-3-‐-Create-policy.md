@@ -15,6 +15,11 @@
 
 <img width="701" height="307" alt="image" src="https://github.com/user-attachments/assets/f758ac50-db5a-4516-8f2e-2bb58f6c6da2" />
 
+**type the policy for givint the authority**
+
+<img width="765" height="345" alt="image" src="https://github.com/user-attachments/assets/eb850dc3-9da8-456c-9a82-231bd733ec64" />
+
+
 
 **Click on the compartment and choose the compartment**
 
