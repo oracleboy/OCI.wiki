@@ -26,7 +26,7 @@
 <img width="450" height="267" alt="image" src="https://github.com/user-attachments/assets/e0ac5f64-8f9b-4049-b090-a24f74915515" />
 
 
-**6 - Then you will see all the OCI icons in the draw.io to create different types of diagrams
+**6 - Then you will see all the OCI icons in the draw.io to create different types of diagrams**
 
 <img width="766" height="392" alt="image" src="https://github.com/user-attachments/assets/308084ef-5e79-4044-b7f7-5850ab7b054f" />
 
