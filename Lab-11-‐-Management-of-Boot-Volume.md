@@ -20,5 +20,7 @@ So, the root directory is the top level directory in the linux system and all ot
 <img width="636" height="422" alt="image" src="https://github.com/user-attachments/assets/17655f7f-3e43-434e-b06d-903761c903f9" />
 
 
-3. 
+3. So here you can see the normal user.
+
+<img width="627" height="486" alt="image" src="https://github.com/user-attachments/assets/63a24f38-f5a2-4786-9961-11362022bd98" />
 
