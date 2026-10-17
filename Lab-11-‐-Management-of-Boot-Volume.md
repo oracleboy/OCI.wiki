@@ -24,3 +24,10 @@ So, the root directory is the top level directory in the linux system and all ot
 
 <img width="627" height="486" alt="image" src="https://github.com/user-attachments/assets/63a24f38-f5a2-4786-9961-11362022bd98" />
 
+
+4. It is variable folder
+
+<img width="539" height="329" alt="image" src="https://github.com/user-attachments/assets/f8b40523-9a32-4801-9467-84ff8f0c2353" />
+
+
+
