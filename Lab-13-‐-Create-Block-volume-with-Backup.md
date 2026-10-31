@@ -5,4 +5,39 @@
 <img width="1254" height="509" alt="image" src="https://github.com/user-attachments/assets/0e139f89-852e-4bf5-8939-fcc09c8e04db" />
 
 
-2. while creating the block volumes always choose the compute and storage compartment
+2. while creating the block volumes always choose the compute and storage compartment and click on create block volume option.
+
+<img width="1279" height="478" alt="image" src="https://github.com/user-attachments/assets/2701d1bf-ef9a-407f-9f65-3610df8c2b5a" />
+
+
+3. In the the create block volume option fill out the name and select compute and storage compartment and choose the volume size as per your need.
+
+<img width="894" height="377" alt="image" src="https://github.com/user-attachments/assets/f6cfbb08-5b78-41f5-9c20-e25dcf6cc017" />
+<img width="897" height="285" alt="image" src="https://github.com/user-attachments/assets/72215f63-34f6-49e2-97e4-5c26d6690eec" />
+
+
+4. scroll down to backup policies select the backup policy compartment and there is 3 options to choose in the backup policy section they are gold,silver,bronze Bronze- data backup of data once in a month , silver- backup of data weekly and mopnthly basis Gold- backup of data monthly,weekly and daily basis. if you choose the gold option you can never loose your data and selection of policy is based on which type of data you have.
+
+<img width="1278" height="399" alt="image" src="https://github.com/user-attachments/assets/22975371-5151-41c7-b1e6-fdc4b377aa2c" />
+
+5. In Volume encryption there are two options first one is oracle managed keys and second one is customer managed keys so currently we have to choose oracle managed keys and then click on create block volume option.
+
+<img width="1279" height="457" alt="image" src="https://github.com/user-attachments/assets/a2225663-fa42-4692-b8a4-ce1e7a9eefa7" />
+
+
+6. Verify details you have selected for block volume such as AD, Compartment, OCID, size etc.
+
+<img width="1262" height="525" alt="image" src="https://github.com/user-attachments/assets/00f7da5e-74c9-40a2-a202-7e5621c8e6ca" />
+
+
+7. Click on attached instance and you will see there no instance attached and then we have to attach instances.
+
+<img width="1143" height="456" alt="image" src="https://github.com/user-attachments/assets/0699ef7f-65fb-42bf-ac1e-ad236d3fc2fd" />
+
+
+
+
+
+
+
+
