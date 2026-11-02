@@ -35,6 +35,13 @@
 <img width="1143" height="456" alt="image" src="https://github.com/user-attachments/assets/0699ef7f-65fb-42bf-ac1e-ad236d3fc2fd" />
 
 
+8. In the attached instance page you have to choose attachment type so we are going to choose iSCSI because it is a universal protocol and also we have to choose access type as default read/write and in instance option choose the select instance and below that choose the comaprtment and also choose the server.
+
+
+
+
+
+
 
 
 
