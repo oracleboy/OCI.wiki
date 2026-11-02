@@ -35,7 +35,19 @@
 <img width="1143" height="456" alt="image" src="https://github.com/user-attachments/assets/0699ef7f-65fb-42bf-ac1e-ad236d3fc2fd" />
 
 
-8. In the attached instance page you have to choose attachment type so we are going to choose iSCSI because it is a universal protocol and also we have to choose access type as default read/write and in instance option choose the select instance and below that choose the comaprtment and also choose the server.
+8. In the attached instance page you have to choose attachment type so we are going to choose iSCSI because it is a universal protocol and also we have to choose access type as default read/write and in instance option choose the select instance and below that choose the comaprtment and also choose the server and at last click on attach server.
+
+<img width="1025" height="255" alt="image" src="https://github.com/user-attachments/assets/3de815d4-a7cc-427d-9547-50fbb81ad410" />
+<img width="1021" height="263" alt="image" src="https://github.com/user-attachments/assets/a12eecd9-d714-4063-b136-a5a437300f83" />
+<img width="1022" height="367" alt="image" src="https://github.com/user-attachments/assets/01945548-55d7-420f-a619-8d4ae83eb352" />
+
+
+9. On the next page you can see attached instance.
+
+<img width="1266" height="432" alt="image" src="https://github.com/user-attachments/assets/1383d899-9cbe-4c81-a467-2efecc5788a8" />
+
+
+10. Click on the three last dots in the attached instance line 
 
 
 
