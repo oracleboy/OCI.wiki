@@ -47,9 +47,36 @@
 <img width="1266" height="432" alt="image" src="https://github.com/user-attachments/assets/1383d899-9cbe-4c81-a467-2efecc5788a8" />
 
 
-10. Click on the three last dots in the attached instance line 
+10. Click on the three last dots in the attached instance line and select iSCSI commands and information option.
+
+<img width="1201" height="333" alt="image" src="https://github.com/user-attachments/assets/85dfb081-e293-48e7-a246-374af5071611" />
 
 
+11. In next page you get command for connecting and disconnecting block volumes.
+
+<img width="997" height="437" alt="image" src="https://github.com/user-attachments/assets/0c6bfc2b-441e-464c-ba1f-a0b0c5bf5954" />
+
+
+12. Attach block volume to an instance via putty by opening putty and giving command lsblk to see the list of current block volume in your instance.
+
+<img width="571" height="236" alt="image" src="https://github.com/user-attachments/assets/53dbd8af-aca3-4ab0-94de-8689ef0aaee4" />
+
+
+13. Now to oci page again and copy connect command in the iscsi information and paste into putty to see the sucessfull attachment of the block volume.
+
+<img width="1015" height="431" alt="image" src="https://github.com/user-attachments/assets/d978d585-2c30-4a0c-9db8-2d05a1a8ed6b" />
+
+<img width="1210" height="290" alt="image" src="https://github.com/user-attachments/assets/9f06afb2-a0d3-4b79-b535-2a327c88afbc" />
+
+
+14. Then again run command lsblk to check wheather the block volume is attached to the instance or not.
+
+<img width="482" height="138" alt="image" src="https://github.com/user-attachments/assets/61b3c1cb-e348-40f8-a66c-278794d18b57" />
+
+
+15. Check block volume is mounted or not so run df -h command to see you can see not mounted yet.
+
+<img width="605" height="196" alt="image" src="https://github.com/user-attachments/assets/59a05781-8bcc-4eab-a138-5ec17fcb3694" />
 
 
 
