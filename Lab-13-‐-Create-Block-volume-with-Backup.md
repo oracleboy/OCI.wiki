@@ -79,6 +79,18 @@
 <img width="605" height="196" alt="image" src="https://github.com/user-attachments/assets/59a05781-8bcc-4eab-a138-5ec17fcb3694" />
 
 
+16. Switch to root user by using command sudo su - root and format the disk with fdisk /dev/sdb command, and type m for help.
+
+<img width="637" height="157" alt="image" src="https://github.com/user-attachments/assets/84210b78-9785-4965-9936-6faecb502e6a" />
+<img width="589" height="560" alt="image" src="https://github.com/user-attachments/assets/7b3fe483-5e9e-432b-83c5-45296612bf99" />
+
+
+17. Select n option for create partition.
+
+<img width="569" height="488" alt="image" src="https://github.com/user-attachments/assets/4857a64b-eced-4e2d-b47d-597428f12009" />
+
+
+
 
 
 
