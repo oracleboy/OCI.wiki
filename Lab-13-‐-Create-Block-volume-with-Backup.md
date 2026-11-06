@@ -90,6 +90,89 @@
 <img width="569" height="488" alt="image" src="https://github.com/user-attachments/assets/4857a64b-eced-4e2d-b47d-597428f12009" />
 
 
+18. Select partition type 1. Primary 2. Extended
+
+<img width="472" height="110" alt="image" src="https://github.com/user-attachments/assets/ce06855a-4ada-4d2e-bd5c-c96c5eb188f3" />
+
+
+19. Hit Enter to choose default option and you will see created partition
+
+<img width="782" height="139" alt="image" src="https://github.com/user-attachments/assets/767b8a68-6a0c-4a71-81e4-1500bc0ab5ea" />
+
+
+20. Hit w and enter to save the changes you did to create partition
+
+<img width="362" height="80" alt="image" src="https://github.com/user-attachments/assets/418e124b-6f82-4258-9019-14ad255ea6d6" />
+
+
+21. Now create physical volume- Run command pvcreate /dev/sdb1 to create physical volume
+
+<img width="437" height="46" alt="image" src="https://github.com/user-attachments/assets/9346c6a6-ebce-4eea-ba71-13cbda612da5" />
+
+
+22. To check created physical volume run command pvdisplay /dev/sdb1
+
+<img width="553" height="187" alt="image" src="https://github.com/user-attachments/assets/e079f60c-469e-4726-8cdc-0e43146168a5" />
+
+
+23. Create a Volume Group (VG) to create Volume group run command vgcreate vg_u01 /dev/sdb1.
+
+<img width="479" height="48" alt="image" src="https://github.com/user-attachments/assets/113599c5-1fe9-462b-971c-c84282f9bf07" />
+
+
+24. To check created Volume group run command vgdisplay vg_u01
+
+<img width="523" height="313" alt="image" src="https://github.com/user-attachments/assets/0c5c5ce6-a808-433b-90cc-c91cc45a236b" />
+
+
+25. Create a Logical Volume (LV) To create LV and map it to our Volume Group (VG) using lvcreate -l 12799 -n lv_u01 vg_u01.
+
+<img width="490" height="51" alt="image" src="https://github.com/user-attachments/assets/8081282e-bd8c-430b-89f5-cd30a201fbc1" />
+
+
+26. To check all the process that we did to mount block volume run command lsblk again
+
+<img width="476" height="164" alt="image" src="https://github.com/user-attachments/assets/845fddca-153e-43ca-8d2c-9aca17b39f80" />
+
+
+27. Mapping LV and VG to create Logical volume inside the volume group run command ls -l /dev/mapper/vg_u01-lv_u01
+
+<img width="634" height="47" alt="image" src="https://github.com/user-attachments/assets/a2d9b6ca-92a7-47c4-ac9a-e6e68478f346" />
+
+
+28. Formatting and mounting LV in file system in ext4 format
+
+To Use command - mkfs.ext4 /dev/mapper/vg_u01-lv_u01
+
+<img width="645" height="207" alt="image" src="https://github.com/user-attachments/assets/0da743ce-bb22-40fe-9573-199c649f5477" />
+
+
+29. Mounting folder so will use this folder to save server data
+
+To use command - mkdir /u01
+
+<img width="392" height="150" alt="image" src="https://github.com/user-attachments/assets/c3822b16-2d8a-4e7c-b6b4-d70451d80ba1" />
+
+
+30. Mounting Logical volume - vg_u01-lv_u01 to folder u01 and to check lsblk
+
+To use command - mount -t ext4 /dev/mapper/vg_u01-lv_u01 /u01
+
+<img width="554" height="227" alt="image" src="https://github.com/user-attachments/assets/d2acb9dc-455c-4bab-9532-588d99d386de" />
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
