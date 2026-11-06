@@ -161,6 +161,32 @@ To use command - mount -t ext4 /dev/mapper/vg_u01-lv_u01 /u01
 <img width="554" height="227" alt="image" src="https://github.com/user-attachments/assets/d2acb9dc-455c-4bab-9532-588d99d386de" />
 
 
+31. Mounting Block Volumes Permanently to permenantly save it we have to add lines (/dev/mapper/ug_u01-lv_u01 /u01 ext4 defaults,_netdev,nofail 0 2) in fstab file in etc folder.
+
+To use Command - vi /etc/fstab
+
+<img width="898" height="647" alt="image" src="https://github.com/user-attachments/assets/14e8ba73-47e5-4edb-9f0a-7b4a9fbeb834" />
+
+
+32. To mount permanently use mount -a command to mount all
+
+<img width="635" height="256" alt="image" src="https://github.com/user-attachments/assets/65f732a2-d816-4b03-8f69-288091359a0d" />
+
+
+33. To check mounted or not run lsblk and df -h
+
+<img width="697" height="381" alt="image" src="https://github.com/user-attachments/assets/9a09674e-1ce6-47d6-b71a-15349121538d" />
+
+
+34. Lastly reboot server to save all the changes and check again its mounted or not
+
+<img width="1017" height="451" alt="image" src="https://github.com/user-attachments/assets/50be1e97-7f7f-4e9d-a748-7a936621ec27" />
+
+
+
+
+
+
 
 
 
