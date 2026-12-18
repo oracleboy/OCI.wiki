@@ -34,11 +34,11 @@ Going to default security list then go to security rule and click on add ingress
 <img width="959" height="331" alt="image" src="https://github.com/user-attachments/assets/cec06763-77e6-463d-9b79-2bb38654996e" />
 
 
-**Create new security ingress rule By using follwing configurations**
+**Step 5 - Create new security ingress rule By using follwing configurations**
 
 Source type - CIDR
 
-Source CIDR - 122.167.118.5/32
+Source CIDR - 152.59.173.210/32
 
 IP Protocol - TCP
 
@@ -47,6 +47,18 @@ destination port range - 22
 Click add ingress rule
 
 <img width="950" height="338" alt="image" src="https://github.com/user-attachments/assets/ef0b0291-ecf2-480f-a817-3b54325b2f15" />
+
+**Step 6 - Check SSH Connectivity**
+
+After adding new ingress rule for SSH connectivity, again login instance via putty and check connectivity
+
+Result - SSH Connection successful
+
+<img width="490" height="283" alt="image" src="https://github.com/user-attachments/assets/009fa542-20db-48f3-872c-0ca28cb0c720" />
+
+
+
+
 
 
 
