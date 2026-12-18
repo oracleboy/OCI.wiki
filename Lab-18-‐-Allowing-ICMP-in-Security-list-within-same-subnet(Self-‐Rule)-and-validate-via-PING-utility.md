@@ -46,5 +46,53 @@ Stateful and stateless rules: A stateful rule tracks permitted traffic and autom
 <img width="952" height="334" alt="image" src="https://github.com/user-attachments/assets/9fe0331f-24fb-4941-a2c4-1b935480a639" />
 
 
+7. Connect to both servers using PuTTY
+
+Open Compute → Instances and select the Comput_Storage compartment. Identify the public IP addresses of bastion1 and server.
+
+Sign in as opc to both servers. Keep the two terminal sessions open for the four connectivity tests.
+
+<img width="802" height="297" alt="image" src="https://github.com/user-attachments/assets/de75b045-f57b-4434-92da-b392abbecd65" />
+
+
+8. sudo su - root After logging in, switch to the root account on each server:
+
+<img width="791" height="295" alt="image" src="https://github.com/user-attachments/assets/195ebc11-45cf-4032-9dd0-590bfdafb5ae" />
+
+
+9. Hostname -i The lab displays 10.0.0.73 for bastion1 and 10.0.0.50 for appserver. The command contains a space between hostname and -i.
+
+<img width="800" height="293" alt="image" src="https://github.com/user-attachments/assets/e69c2a47-8e99-4690-b00f-3e75565d4c7c" />
+
+
+10. Now go in oci and in vcn in egress rule click on edit option enable Stateless, leave the destination CIDR 0.0.0.0/0 and IP protocol All Protocols unchanged, then select Save changes.
+
+<img width="775" height="343" alt="image" src="https://github.com/user-attachments/assets/b4e23574-77e1-41c0-94a1-35a2299b25c5" />
+
+
+11. Test connectivity from each server to the other server's private IP address:** now 10.0.0.73 for bastion1 and 10.0.0.50 for appserver.
+
+<img width="827" height="287" alt="image" src="https://github.com/user-attachments/assets/0a7c8f7a-d261-4953-aa01-094efbad2efa" />
+
+
+12. In Ingress Rules, remove the two existing ICMP Type 3 rules for this controlled lab test, leaving the SSH rule in place.
+
+<img width="923" height="292" alt="image" src="https://github.com/user-attachments/assets/2c2e6dd3-219e-44b6-8b38-0b178491e4cf" />
+
+
+13. Configure the new rule as follows:
+
+<img width="1017" height="283" alt="image" src="https://github.com/user-attachments/assets/fa8055aa-c0d7-4d7a-b9db-1ee3bc519ef4" />
+
+<img width="945" height="342" alt="image" src="https://github.com/user-attachments/assets/ba8dfbd1-876a-4014-bee2-e16688454a8a" />
+
+
+14. Run the same ping commands in both PuTTY sessions:
+
+<img width="851" height="281" alt="image" src="https://github.com/user-attachments/assets/dd358a7c-5836-4202-a51c-5c28575b65ec" />
+
+
+
+
 
 
